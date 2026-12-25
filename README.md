@@ -1,3 +1,4 @@
+![TI-99/4A Glossary Banner](banner.jpg)
 # TI-99/4A Glossary
 Acronyms and other terms pertaining to the Texas Instruments TI-99/4A home computer from the early '80s
 
